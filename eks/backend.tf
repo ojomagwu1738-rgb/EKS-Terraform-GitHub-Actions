@@ -7,6 +7,8 @@ terraform {
     }
   }
 terraform {
+  required_version = ">= 1.9.3"
+
   backend "s3" {
     bucket       = "ojo-eks-tfstate-12345"
     key          = "eks/terraform.tfstate"
