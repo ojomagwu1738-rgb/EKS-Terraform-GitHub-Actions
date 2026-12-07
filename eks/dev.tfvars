@@ -1,26 +1,26 @@
 aws-region = "eu-north-1"
 env        = "dev"
 
-cluster-name = "dev-eks-cluster"
+cluster-name = "eks-cluster"
 
 vpc-cidr-block = "10.0.0.0/16"
-vpc-name       = "dev-vpc"
-igw-name       = "dev-igw"
+vpc-name       = "vpc"
+igw-name       = "igw"
 
-pub-subnet-count      = 2
-pub-cidr-block        = ["10.0.1.0/24", "10.0.2.0/24"]
-pub-availability-zone = ["eu-north-1a", "eu-north-1b"]
-pub-sub-name          = "dev-public-subnet"
+pub-subnet-count      = 3
+pub-cidr-block        = ["10.0.1.0/24", "10.0.2.0/24", "10.0.3.0/24"]
+pub-availability-zone = ["eu-north-1a", "eu-north-1b", "eu-north-1c"]
+pub-sub-name          = "public-subnet"
 
-pri-subnet-count      = 2
-pri-cidr-block        = ["10.0.3.0/24", "10.0.4.0/24"]
-pri-availability-zone = ["eu-north-1a", "eu-north-1b"]
-pri-sub-name          = "dev-private-subnet"
+pri-subnet-count      = 3
+pri-cidr-block        = ["10.0.4.0/24", "10.0.5.0/24", "10.0.6.0/24"]
+pri-availability-zone = ["eu-north-1a", "eu-north-1b", "eu-north-1c"]
+pri-sub-name          = "private-subnet"
 
-public-rt-name  = "dev-public-route-table"
-private-rt-name = "dev-private-route-table"
-eip-name        = "dev-eip"
-ngw-name        = "dev-nat-gateway"
+public-rt-name  = "public-route-table"
+private-rt-name = "private-route-table"
+eip-name        = "eip"
+ngw-name        = "nat-gateway"
 eks-sg          = "dev-eks-sg"
 
 # EKS
