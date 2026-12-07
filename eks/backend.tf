@@ -6,12 +6,12 @@ terraform {
       version = "~> 5.49.0"
     }
   }
+terraform {
   backend "s3" {
-    bucket         = "dev-aman-tf-bucket"
-    region         = "us-east-1"
-    key            = "eks/terraform.tfstate"
-    dynamodb_table = "Lock-Files"
-    encrypt        = true
+    bucket       = "ojo-eks-tfstate-12345"
+    key          = "eks/terraform.tfstate"
+    region       = "eu-north-1"
+    use_lockfile = true
   }
 }
 
