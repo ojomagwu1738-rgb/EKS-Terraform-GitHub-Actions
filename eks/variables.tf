@@ -36,7 +36,6 @@ variable "endpoint-public-access" {}
 variable "ondemand_instance_types" {
   default = ["t3.small"]
 }
-
 variable "spot_instance_types" {
   default = ["t3.small", "t3a.small"]
 }
