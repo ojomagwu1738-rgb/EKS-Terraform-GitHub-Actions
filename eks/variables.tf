@@ -1,4 +1,6 @@
-variable "aws-region" {}
+variable "aws-region" {
+  default = "eu-north-1"
+}
 variable "env" {}
 variable "cluster-name" {}
 variable "vpc-cidr-block" {}
@@ -26,17 +28,18 @@ variable "eip-name" {}
 variable "ngw-name" {}
 variable "eks-sg" {}
 
-
 # EKS
 variable "is-eks-cluster-enabled" {}
 variable "cluster-version" {}
 variable "endpoint-private-access" {}
 variable "endpoint-public-access" {}
 variable "ondemand_instance_types" {
-  default = ["t3a.medium"]
+  default = ["t3.small"]
 }
 
-variable "spot_instance_types" {}
+variable "spot_instance_types" {
+  default = ["t3.small", "t3a.small"]
+}
 variable "desired_capacity_on_demand" {}
 variable "min_capacity_on_demand" {}
 variable "max_capacity_on_demand" {}
@@ -46,6 +49,6 @@ variable "max_capacity_spot" {}
 variable "addons" {
   type = list(object({
     name    = string
-    version = string
+    version = optional(string)
   }))
 }
