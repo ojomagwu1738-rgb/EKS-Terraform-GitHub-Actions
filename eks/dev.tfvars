@@ -30,7 +30,7 @@ endpoint-private-access = true
 endpoint-public-access  = true
 
 ondemand_instance_types = ["t3.small"]
-spot_instance_types     = ["t3.small", "t3.medium"]
+spot_instance_types     = ["t3.small"]
 
 desired_capacity_on_demand = 1
 min_capacity_on_demand     = 1
